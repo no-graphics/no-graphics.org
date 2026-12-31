@@ -14,7 +14,7 @@ env:
   CARGO_TERM_COLOR: always
   CLICOLOR: 1
   RUST_BACKTRACE: 1
-  RUST_TOOLCHAIN_STABLE: "1.100"
+  RUST_TOOLCHAIN_STABLE: "1.101"
 
 concurrency:
   group: "${{ github.workflow }}-${{ github.ref }}"
